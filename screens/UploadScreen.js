@@ -3,7 +3,7 @@ import { View, Text, TouchableOpacity, StyleSheet, Alert, ActivityIndicator, Scr
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import axios from 'axios';
 
-const API_URL = 'https://jobapi-production-9bcc.up.railway.app/api';
+const API_URL = 'https://jobapi-l0m9.onrender.com/api';
 
 export default function UploadScreen({ navigation }) {
   const [excelFile, setExcelFile] = useState(null);

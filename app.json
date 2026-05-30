@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "c90e7c30-fb79-424a-85ed-6f405ea1d8f2"
+      }
+    },
+    "android": {
+      "package": "com.hari_kishore32.jobaiappv2"
+    }
+  }
+}

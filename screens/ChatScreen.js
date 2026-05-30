@@ -148,8 +148,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import axios from 'axios';
 
 const API_URL = Platform.OS === 'android' 
-  ? 'https://jobapi-production-9bcc.up.railway.app/api' 
-  : 'https://jobapi-production-9bcc.up.railway.app/api';
+  ? 'https://jobapi-l0m9.onrender.com/api' 
+  : 'https://jobapi-l0m9.onrender.com/api';
 
 export default function ChatScreen({ navigation, setToken }) {
   const [messages, setMessages] = useState([
